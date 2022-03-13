@@ -16,13 +16,13 @@ Le client a besoin d'un site vitrine pour son entreprise de jeu vidéo indépend
 
 ## Technologies choisies
 
-* Backend : php/symfony
+* Backend : php/symfony, mysql
 * Frontend : react
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/Karitchi/Projet-dev-III/projects/1)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
@@ -42,7 +42,7 @@ Nous utilisons git avec github. Nous avons opter pour le workflow "github flow" 
 ## Gestionnaire de tâches
 
 
-Nous avons mit en place une todo list sur notre serveur discord. chacun peut alors prendre une tache et travailler dessus.
+Nous avons mit en place une todo list sur ce repository, chacun peut alors prendre une tache et travailler dessus.
 
 ## Autres outils
 
