@@ -47,6 +47,7 @@ Nous communiquons grâce a un serveur discord. Cela nous permet de rapidement po
 ## Git 
 
 [Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+
 Nous utilisons git avec github. Nous avons opter pour le workflow "github flow" qui nous permet de classer chaque nouvelle fonctionnalité, bugfix,... Dans une branche distinct. Cela nous permet de garder un historique propre sans ajouter trop de complexité au projet.
 
 ## Gestionnaire de tâches
@@ -58,4 +59,5 @@ Nous avons mit en place une todo list sur notre serveur discord. chacun peut alo
 ## Autres outils
 
 [Quels autres outils ont été utilisés?  Pourquoi?]
+
 vs code
