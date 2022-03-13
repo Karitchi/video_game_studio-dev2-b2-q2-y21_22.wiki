@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
 [Biermez Nicolas] | [Karitchi] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
+[Borca Mark] | [MarkBorca] | https://github.com/Karitchi/Projet-dev-III/issues/4#issue-1167645021 | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
