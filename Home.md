@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Biermez Nicolas | Karitchi | [Lien US] | [Lien US] 
+Biermez Nicolas | Karitchi | https://github.com/Karitchi/Projet-dev-III/issues/21#issue-1167660619 | [Lien US] 
 Borca Mark | MarkBorca | https://github.com/Karitchi/Projet-dev-III/issues/4#issue-1167645021 | [Lien US] 
 Nechifor Bogdan | NechiforBogdan | https://github.com/Karitchi/Projet-dev-III/projects/1#card-79050683 | https://github.com/Karitchi/Projet-dev-III/projects/1#card-79050702
 Nathan Sancke | Lopidurs | [Lien US](https://github.com/Karitchi/Projet-dev-III/issues/19) | [Lien US](https://github.com/Karitchi/Projet-dev-III/issues/19) 
