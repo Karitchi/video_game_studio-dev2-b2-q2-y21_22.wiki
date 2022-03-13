@@ -13,6 +13,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 ## Description du projet
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+
 Le client a besoin d'un site vitrine pour son entreprise de jeu vidéo indépendante, il aimerait pouvoir tenir au courants les joueurs des dernières nouveautés du studio. Il aimerait également un jeu, directement implémenté sur le site.
 
 ## Technologies choisies
