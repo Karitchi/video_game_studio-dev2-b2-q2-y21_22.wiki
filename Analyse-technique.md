@@ -7,6 +7,7 @@
 # Backend
 
 **[Technologie choisie]**
+Nous avons choisit d'utiliser php/symfony, react et webgl.
 
 1. Justification du choix 
 
@@ -17,6 +18,9 @@ Exemples de ce qu'il ne faut pas faire :
 - "parce que nous avons fait du Python en Q1 "
 - "parce que nous avions envie d'apprendre cette technologique "
 - "parce que c'est une technologie très utilisée sur Internet ]
+
+php/symfony est la manière la plus simple d’implémenter notre site. Cette technologie nous permet de ne pas avoir a gérer le coté asynchrone de node js dont nous n'avons de toute façon pas besoin.
+Nous utilisons webgl pour implémenter le jeu.
 
 2. Organisation du code
 
