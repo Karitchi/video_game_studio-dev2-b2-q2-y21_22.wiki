@@ -46,4 +46,4 @@ Nous avons mit en place une todo list sur ce repository, chacun peut alors prend
 
 ## Autres outils
 
-vs code: c'est un outils modulable qui peut s'adopter à nos besoins.
+vs code: c'est un outils modulable qui peut s'adapter à nos besoins.
