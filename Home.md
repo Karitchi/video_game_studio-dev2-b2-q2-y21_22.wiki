@@ -23,7 +23,7 @@ Le client a besoin d'un site vitrine pour son entreprise de jeu vidéo indépend
 ## Liens vers les outils
 
 * [Gestionnaire de tâches](https://github.com/Karitchi/Projet-dev-III/projects/1)
-* [Gestionnaire de temps](https://url_to_fill)
+* [Gestionnaire de temps](https://app.clockify.me/tracker)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 
 
@@ -42,8 +42,9 @@ Nous utilisons git avec github. Nous avons opter pour le workflow "github flow" 
 ## Gestionnaire de tâches
 
 
-Nous avons mit en place une todo list sur ce repository, chacun peut alors prendre une tache et travailler dessus.
+Nous avons mit en place une todo list dans l'onglet projet de ce repository, chacun peut alors prendre une tache et travailler dessus.
 
 ## Autres outils
 
 vs code: c'est un outils modulable qui peut s'adapter à nos besoins.
+xampp: pour gerer le php.
