@@ -2,25 +2,25 @@
 
 1. Contexte
 
-Notre client veut un site qui lui permet de presenter des jeux créés par son studio. Il veut aussi presenter des futurs projets et annoncer leur état d'avancement. 
+Notre a déjà un site mais il est assez compliqué à maintenir et il commence a vieillir. Il veut un site qui lui permettant de présenter les jeux créés par son studio. Il veut aussi présenter des futurs projets et annoncer leur état d'avancement. 
 
 2. Présentation du client et de son domaine d'activité
 
-Un studio startup compose de 5 personnes. La création des jeux vidéo n'est pas leur activité principale. 
+C'est un studio de jeu vidéo indépendant créé il y a 8 ans, composé de 5 personnes. Ils crée surtout des jeux de plateformes, pour tous les ages. Ils ont, pour l'instant, sorti une dizaine de jeux.
 
 3. Description du besoin
 
-Notre client aimerait un nouveau site. Cela permettrait a ses clients de bénéficier d'un site au gout du jour pour se tenir au courant des dernières nouveautés et d'attirer une nouvelle clientèle.
+des nouveautés sortent assez souvent sur leurs jeux, notre client aimerait donc pouvoir mettre son site plus facilement à jour que pour l'instant. Il aimerait aussi avoir une plus belle vitrine pour son studio, être mieux référencé et avoir un jeu directement intégré au site pour retenir l'attention des visiteurs.
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-Etre mieux référencé, pouvoir facilement mettre a jour le site. 
+Etre mieux référencé, pouvoir facilement mettre a jour le site, séduire de nouveaux visiteurs. 
 
 5. Contraintes
 
 Réaliser le projet dans un laps de temps réduit.
-Utiliser symfony et react.
 Créer un jeu directement intégré dans le site.
+Respecter une charte graphique.
 
 # Contacts avec le client
 
