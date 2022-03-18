@@ -16,15 +16,9 @@ Nous avons choisit d'utiliser php/symfony et Mongodb.
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Symfony est un framework flexible et facile d’utiliser qui s’adapte facilement aux grands et petits projets. Symfony est utilisé internationalement avec une large communité et mises à jour souvent. 
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
-
-php/symfony est la manière la plus simple d’implémenter notre site. Cette technologie nous permet de ne pas avoir a gérer le coté asynchrone de node js dont nous n'avons de toute façon pas besoin.
+Dans le cadre de notre projet on est intéressé de la modularité du framework et composants réutilisables.
 
 2. Organisation du code
 
