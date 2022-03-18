@@ -12,7 +12,7 @@
 # Backend
 
 **Symfony**
-Nous avons choisit d'utiliser php/symfony et mysql.
+Nous avons choisit d'utiliser php/symfony et Mongodb.
 
 1. Justification du choix 
 
