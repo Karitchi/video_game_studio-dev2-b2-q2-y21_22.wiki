@@ -73,6 +73,11 @@ React est un framework relativement récent (2013) mais est déjà l'un des plus
 - rapide
 - permet de charger les data sans rafraichir la page
 
+### Désavantage
+
+- nécessite de comprendre le modèle MVC
+- peu de documentation officiel
+
 ### Concurent écarté
 
 **Angular** est très étoite concurence avec React est un excellent framework avec beaucoup de fonctionnalités. Il à été écarté car nous l'avons jugé comme trop complexe à prendre en main, se qui retarderait le dévloppement.  
