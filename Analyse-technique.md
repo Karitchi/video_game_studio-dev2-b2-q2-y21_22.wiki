@@ -57,14 +57,14 @@ php/symfony est la manière la plus simple d’implémenter notre site. Cette te
 
 # Frontend 
 
-**React**
+##React##
 
 1. Justification du choix du framework JS  
 
 Le framework utilisé serra React. 
 React est un framework relativement récent (2013) mais est déjà l'un des plus utilisé. Il vient de base avec une petite base de fonction intégréer mais on peut facilement ajouté des librairies en cas de besoin pour augmenté ces dernières. React se base sur le principe de composants, qui sont des petits modules que nous paramettrons comme nous le souhaittons (HTML, JS et CSS) et puis venons insérer dans notre page. Grâce à ce système, nous pouvons facilement réutilisé ces éléments, avons un code plus claire et ordonné et avons à notre dispossisions pleins d'éléments précréer par la communauté qui nous permets de gagné en temps et en éfficasiter.  
 
-*Avantages*
+###Avantages###
  
 - flexible
 - varié
@@ -73,7 +73,7 @@ React est un framework relativement récent (2013) mais est déjà l'un des plus
 - rapide
 - permet de charger les data sans rafraichir la page
 
-*Concurent écarté*  
+###Concurent écarté###  
 
 **Angular** est très étoite concurence avec React est un excellent framework avec beaucoup de fonctionnalités. Il à été écarté car nous l'avons jugé comme trop complexe à prendre en main, se qui retarderait le dévloppement.  
 
