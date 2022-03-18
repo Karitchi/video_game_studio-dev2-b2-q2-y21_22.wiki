@@ -45,7 +45,7 @@ php/symfony est la manière la plus simple d’implémenter notre site. Cette te
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : mysql
+# Base de données : Mongodb
 
 1. Justification du choix 
 
