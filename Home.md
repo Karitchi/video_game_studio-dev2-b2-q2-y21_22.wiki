@@ -48,3 +48,4 @@ Nous avons mit en place une todo list dans l'onglet projet de ce repository, cha
 
 vs code: c'est un outils modulable qui peut s'adapter à nos besoins.
 xampp: pour gerer le php.
+Figma: outil qui nous permet de concevoir des maquettes du site afin de planifier l'aspect site
