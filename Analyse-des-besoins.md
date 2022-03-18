@@ -2,11 +2,11 @@
 
 1. Contexte
 
-Notre client a déjà un site lui permettant de mettre en avant les jeux vidéos de son studio, cependant, son site commence a vieillir et il aimerait en avoir un nouveau.
+Notre client veut un site qui lui permet de presenter des jeux créés par son studio. Il veut aussi presenter des futurs projets et annoncer leur état d'avancement. 
 
 2. Présentation du client et de son domaine d'activité
 
-Le client est le patron d'un studio de jeux vidéos indépendant.
+Un studio startup compose de 5 personnes. La création des jeux vidéo n'est pas leur activité principale. 
 
 3. Description du besoin
 
@@ -14,7 +14,7 @@ Notre client aimerait un nouveau site. Cela permettrait a ses clients de bénéf
 
 4. Objectif / valeur ajoutée du projet pour le client
 
-Etre mieux référencé, pouvoir plus facilement mettre a jour le site. 
+Etre mieux référencé, pouvoir facilement mettre a jour le site. 
 
 5. Contraintes
 
