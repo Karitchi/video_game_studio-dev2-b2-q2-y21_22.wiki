@@ -16,7 +16,7 @@ Le client a besoin d'un site vitrine pour son entreprise de jeu vidéo indépend
 
 ## Technologies choisies
 
-* Backend : php/symfony, mysql
+* Backend : php/symfony
 * Frontend : react
 
 
