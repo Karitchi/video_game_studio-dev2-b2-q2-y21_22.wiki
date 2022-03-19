@@ -44,12 +44,13 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 # Backlog
 # Liste des utilisateurs
 
-* Administrateur : C'est le patron du studio, il a besoin d'outils lui permettant de modifier les différentes pages du site.
+* Administrateur : C'est le patron du studio, il a besoin d'outils lui permettant de modifier les différentes pages du site. Il a tous les 
+                   droits sur le site.
 
 * Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Utilisateur : Ce sont généralement des personnes entre 18 et 25 ans, Il a besoin d'avoir une vue d'ensemble des jeux créé et de rapidement 
-                pouvoir voir toutes les nouveautés.   
+* Utilisateur : C'est généralement une personne entre 18 et 25 ans, Il a besoin d'avoir une vue d'ensemble des jeux créé et de rapidement 
+                pouvoir voir toutes les nouveautés. Ils ne peuvent rien modifier sur le site.
 
 # User Stories
 
@@ -57,10 +58,38 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
+As a user, I would like a games page containing a list of all the games with a short description in order to obtain all the essential information of the different studio games at a glance.
+
+As a user, I would like a see game button that takes me to a page with a more detailed description of the selected game and a gallery of images to give me a better idea of the game.
+
+As an user, I would like an about page with a presentation of the studio in order to have an overview of it.
+
+As an administrator, I would like a modify button on all the elements of the site that can be modified in the future in order to be able to change, for example, the description of a game, an image, ...
+
+As administrator I want to be able to modify the content of the page of a game or a project presented by the studio.
+
+As administrator I want to be able to add games with customized content to be able to present games made by the studio
+
+As administrator I want to be able to delete game or project page in case it needs to be deleted
+
+As an administrator, I would like a confirmation pop-up when I edit/delete an item so that I don't post an item to the site by mistake.
+
+As a user, I would like a little game wich I can play directly on the website.
+
+As a user, I would like a forums page containing all video games and projects in development which contains announcements and the latest updates.
+
+As a administrator, I would like featured games section at the bottom of the about page to add games from other partner studios
+
+As a user I want to have a functional form in order to contact the studio.
+
+As a user I want to be able to get an e-mail subscription in order to see upcoming games.
+
+As a user, I would like a careers page containing recruitment information so that I can easily submit my application to work in the studio.
+
+
+
+
+
 
 # Conception de l'UI
 
