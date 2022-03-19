@@ -34,7 +34,19 @@ Symfony est un framework open-source basé sur PHP qui utilise le modèle de con
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+```
+Web-App
+├── modules
+│   └── ...
+├── src
+│   ├── Controller
+│   │   └── DefaultController.php
+├── templates
+│   ├── default
+│   │   └── index.html.twig
+│   └── base.html.twig
+└── ...
+```
 
 3. Diagramme de classes UML
 
