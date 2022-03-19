@@ -47,14 +47,15 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 * Administrateur : C'est le patron du studio, il a besoin d'outils lui permettant de modifier les différentes pages du site. Il a tous les 
                    droits sur le site.
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
 * Utilisateur : C'est généralement une personne entre 18 et 25 ans, Il a besoin d'avoir une vue d'ensemble des jeux créé et de rapidement 
                 pouvoir voir toutes les nouveautés. Ils ne peuvent rien modifier sur le site.
 
-# User Stories
+* Utilisateur enregistré : Ce sont des personnes un peu plus investies dans les projets du studio que les utilisateurs normaux. Ils n'ont 
+                           aucuns outils d'administration, mais peuvent discuter avec d'autres personnes sur le forum du site.
 
-[A TRIER PAR PRIORITE]
+
+
+# User Stories
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
