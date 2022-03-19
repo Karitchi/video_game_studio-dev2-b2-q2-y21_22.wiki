@@ -16,9 +16,21 @@ Nous avons choisit d'utiliser php/symfony et Mongodb.
 
 1. Justification du choix 
 
-Symfony est un framework flexible et facile d’utiliser qui s’adapte facilement aux grands et petits projets. Symfony est utilisé internationalement avec une large communité et mises à jour souvent. 
+Symfony est un framework open-source basé sur PHP qui utilise le modèle de conception de projet MVC. Il permet aux développeurs de créer des applications évolutives et d'expérimenter l'environnement RAD (Rapid Application Development). Le cadre permet de tester, de déboguer et de documenter facilement des applications robustes de niveau entreprise.
 
-Dans le cadre de notre projet on est intéressé de la modularité du framework et composants réutilisables.
+### Avantages
+- Capacités de gain de temps
+- flexibilité
+- Facilité d'utilisation
+
+### Désavantage
+- Difficile à maîtriser
+
+### Concurent écarté
+
+**Laravel** est un framework Web open source connu pour sa gestion côté serveur du routage, de l'authentification HTML, des modèles, etc. Laravel est écrit en PHP et est basé sur Symfony qui fournit des composants/bibliothèques PHP réutilisables.
+
+**Ruby on Rails** - Un framework d'application Web qui comprend tout le nécessaire pour créer des applications Web basées sur une base de données selon le modèle Model-View-Controller (MVC).** 
 
 2. Organisation du code
 
