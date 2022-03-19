@@ -50,10 +50,6 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 * Utilisateur : C'est généralement une personne entre 18 et 25 ans, Il a besoin d'avoir une vue d'ensemble des jeux créé et de rapidement 
                 pouvoir voir toutes les nouveautés. Ils ne peuvent rien modifier sur le site.
 
-* Utilisateur enregistré : Ce sont des personnes un peu plus investies dans les projets du studio que les utilisateurs normaux. Ils n'ont 
-                           aucuns outils d'administration, mais peuvent discuter avec d'autres personnes sur le forum du site.
-
-
 
 # User Stories
 
