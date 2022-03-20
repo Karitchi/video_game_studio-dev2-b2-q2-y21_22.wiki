@@ -67,8 +67,13 @@ Web-App
 
 1. Justification du choix 
 
-On a travaillé avec MongoDB dans le premier semestre et on a constaté que c'est un bon choix pour notre base de données grace a sa scalabilité, ses performances et sa flexibilité.
-Elle utilise aussi un système de gestion en JSON et BSON qui est toujours un plus pour nous.
+Dans notre projet, le client veut pouvoir modifier des donnes facilement. Le client doit aussi créer des nouvelles pages ou annonces facilement. Notre app doit pouvoir accommoder une large quantité des données.
+
+Grace a leur scalabilité, performances et flexibilité, on avait choisis de travailler avec une basse des donnes non-relationelle.
+
+### Avantages
+
+### Désavantage
 
 2. Diagrammes
 
