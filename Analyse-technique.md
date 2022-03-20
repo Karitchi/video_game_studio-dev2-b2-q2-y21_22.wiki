@@ -37,14 +37,13 @@ Symfony est un framework open-source basé sur PHP qui utilise le modèle de con
 ```
 Web-App
 ├── models
-│   └── ...
 ├── src
-│   ├── Controller
-│   │   └── DefaultController.php
+│   └── Controller
+│
 ├── templates
 │   ├── default
-│   │   └── index.html.twig
 │   └── base.html.twig
+│
 └── ...
 ```
 
@@ -82,7 +81,6 @@ Grace a leur scalabilité, performances et flexibilité, on avait choisis de tra
 - Pas de système direct pour créer des liens entre les documents.
 
 2. Diagrammes
-
 ![image](https://user-images.githubusercontent.com/86003342/159177320-4d8bf478-5356-4078-8d15-2e3329636d8b.png)
 
 Les données sont classées par objets, contenant a chaque fois un id pour les identifier et différents champs pour le contenu.
@@ -123,7 +121,24 @@ Bootstrap-React: une bibliothèque permettant de profité des avantages bootstra
 3. Organisation du code
 
 *Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend*
-![Organisation du code](https://user-images.githubusercontent.com/62069633/159045555-0a3e9c86-8654-4cbd-b22f-7366e5dc8bc5.png)
+
+```
+Web-App
+├── assets
+│   ├── assets
+│   ├── components
+│   ├── controllers
+│   ├── styles
+│   └── app.js
+│
+├── templates
+│   ├── default
+│   │   └── index.html.twig
+│   └── base.html.twig
+│
+└── ...
+```
+```![Organisation du code](https://user-images.githubusercontent.com/62069633/159045555-0a3e9c86-8654-4cbd-b22f-7366e5dc8bc5.png)```
 
 4. Apparence
 
