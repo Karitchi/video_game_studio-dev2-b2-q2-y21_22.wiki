@@ -86,6 +86,7 @@ Grace a leur scalabilité, performances et flexibilité, on avait choisis de tra
 ![image](https://user-images.githubusercontent.com/86003342/159177320-4d8bf478-5356-4078-8d15-2e3329636d8b.png)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
+Les données sont classées par objets, contenant a chaque fois un id pour les identifier et différents champs pour le contenu.
 
 # Frontend 
 
