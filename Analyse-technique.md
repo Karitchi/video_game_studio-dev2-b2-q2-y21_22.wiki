@@ -72,8 +72,14 @@ Dans notre projet, le client veut pouvoir modifier des donnes facilement. Le cli
 Grace a leur scalabilité, performances et flexibilité, on avait choisis de travailler avec une basse de donnée non-relationnelle.
 
 ### Avantages
+- Fonctionnalités rapide à déployés par rapport à mysql, etc...
+- Mongodb propose un support pertinent et leurs équipes répondent vite.
+- La performance.
+- La sécurité.
 
 ### Désavantage
+- Certaines fonctionnalités disponible dans mysql ou autre ne sont pas encore implémentées.
+- Pas de système direct pour créer des liens entre les documents.
 
 2. Diagrammes
 
