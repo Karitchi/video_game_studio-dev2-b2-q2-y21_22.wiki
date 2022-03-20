@@ -2,7 +2,7 @@
 
 1. Contexte
 
-Notre client a déjà un site mais il a été fais rapidement au lancement de leurs premier jeu et n'est donc pas très bien fini. Il veut un site qui lui permettant de présenter les jeux créés par son studio. Il veut aussi présenter des futurs projets et annoncer leur état d'avancement. 
+Notre client a déjà un site mais il a été fait rapidement au lancement de leur premier jeu et n'est donc pas très bien fini. Il veut un site lui permettant de présenter les jeux créés par son studio. Il veut aussi présenter des futurs projets et annoncer leur état d'avancement. 
 
 2. Présentation du client et de son domaine d'activité
 
