@@ -44,8 +44,8 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 # Backlog
 # Liste des utilisateurs
 
-* Administrateur : C'est le patron du studio, il a besoin d'outils lui permettant de modifier les différentes pages du site. Il a tous les 
-                   droits sur le site.
+* Administrateur : Il s'agit du patron du studio, il a besoin d'une interface clair et simple lui permettant de modifier les différents 
+                   éléments du site. Il a tous les droits sur celui-ci.
 
 * Utilisateur : C'est généralement une personne entre 18 et 25 ans, Il a besoin d'avoir une vue d'ensemble des jeux créé et de rapidement 
                 pouvoir voir toutes les nouveautés. Ils ne peuvent rien modifier sur le site.
@@ -89,12 +89,12 @@ As a user, I would like a careers page containing recruitment information so tha
 
 1. Présentation des principes de conception UI/UX 
 
-L'ux et l'ui de ce site sont assez classique puisqu'il s'agit d'un site vitrine, nous avons opté pour une barre de navigation en haut de la page, un affichage en grille pour le contenu de celle-ci, et un bas de page reprenant certaines informations légales, etc... 
-Nous avons fait attention a garder un contraste élevé et un certain espacement entre les éléments pour les différentes sections du site pour permettre une lecture facile et une navigation efficace.
+L'ux et l'ui de ce site sont assez classique puisqu'il s'agit d'un site vitrine, nous avons opté pour une barre de navigation en haut de la page, un affichage en grille pour le contenu de celle-ci et un bas de page reprenant certaines informations légales, etc... 
+Nous avons fait attention a garder un contraste élevé et un certain espacement entre les éléments pour les différentes sections d'une page pour permettre une lecture facile et une navigation efficace.
 
 2. Design 
 
-Notre client veux une site sobre pour que les images de leurs jeux vidéos ressortent mieux, et que celles-ci soient grandes. Nous lui avons donc proposer un design très simple, une grille pour les éléments principaux du site et une navbar et un footer blanc sur fond noir.
+Notre client veut une site sobre pour que les images de leurs jeux vidéos ressortent mieux, et que celles-ci soient grandes. Nous lui avons donc proposer un design très simple, une grille pour les éléments principaux du site et une navbar et un footer blanc sur fond noir.
 
 Nous avons realiser une maquette a l'aide de figma : https://www.figma.com/file/ZojA8tDn9e7yk8raLzMboz/Untitled?node-id=2%3A58
 
