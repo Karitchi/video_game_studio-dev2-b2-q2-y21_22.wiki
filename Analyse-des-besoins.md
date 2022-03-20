@@ -30,7 +30,6 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 
 2. Compte-rendu des contacts avec le client
 
-3. Compte-rendu des contacts avec le client
 
 
 | Date         | Eléments discutés                   | Feedback du client |
