@@ -83,7 +83,7 @@ Grace a leur scalabilité, performances et flexibilité, on avait choisis de tra
 
 2. Diagrammes
 
-[Schémas EA / Relationnel de la DB]
+![image](https://user-images.githubusercontent.com/86003342/159177320-4d8bf478-5356-4078-8d15-2e3329636d8b.png)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 
