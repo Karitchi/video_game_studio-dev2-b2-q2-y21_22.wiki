@@ -67,6 +67,9 @@ Web-App
 
 1. Justification du choix 
 
+On a travaillé avec MongoDB dans le premier semestre et on a constaté que c'est un bon choix pour notre base de données grace a son scalabilité ses performances et sa flexibilité.
+Il utilise aussi un système de gestion en JSON et BSON qui est toujours un plus pour nous.
+
 2. Diagrammes
 
 [Schémas EA / Relationnel de la DB]
