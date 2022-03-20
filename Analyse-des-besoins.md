@@ -6,7 +6,7 @@ Notre client a déjà un site mais il a été fait rapidement au lancement de le
 
 2. Présentation du client et de son domaine d'activité
 
-Ce studio est un start-up conçu il y a 6 mois, composé de 5 personnes. Ils travaillent sur un jeu depuis un an et ils nous ont demandé de construire leur site. Ils avaient déjà un site en construction mais à cause d'un manque de temps et de connaissances ils l'on abandonne et ils nous ont demandé de leur faire un autre.
+Ce studio est un start-up conçu il y a 6 mois, composé de 5 personnes. Ils travaillent sur un jeu depuis un an et ils nous ont demandé de construire leur site.
 
 3. Description du besoin
 
