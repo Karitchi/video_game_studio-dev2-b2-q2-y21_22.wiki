@@ -2,11 +2,11 @@
 
 1. Contexte
 
-Notre a déjà un site mais il est assez compliqué à maintenir et il commence a vieillir. Il veut un site qui lui permettant de présenter les jeux créés par son studio. Il veut aussi présenter des futurs projets et annoncer leur état d'avancement. 
+Notre client a déjà un site mais il a été fais rapidement au lancement de leurs premier jeu et n'est donc pas très bien fini. Il veut un site qui lui permettant de présenter les jeux créés par son studio. Il veut aussi présenter des futurs projets et annoncer leur état d'avancement. 
 
 2. Présentation du client et de son domaine d'activité
 
-C'est un studio de jeu vidéo indépendant créé il y a 8 ans, composé de 5 personnes. Ils crée surtout des jeux de plateformes, pour tous les ages. Ils ont, pour l'instant, sorti une dizaine de jeux.
+C'est un studio de jeu vidéo indépendant créé il y a 3 ans, composé de 5 personnes. Ils crée surtout des jeux de plateformes, pour tous les ages. Ils ont, pour l'instant, sorti cinq jeux.
 
 3. Description du besoin
 
@@ -82,9 +82,6 @@ As a user I want to have a functional form in order to contact the studio.
 As a user I want to be able to get an e-mail subscription in order to see upcoming games.
 
 As a user, I would like a careers page containing recruitment information so that I can easily submit my application to work in the studio.
-
-
-
 
 
 
