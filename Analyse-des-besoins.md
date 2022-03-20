@@ -6,11 +6,11 @@ Notre client a déjà un site mais il a été fais rapidement au lancement de le
 
 2. Présentation du client et de son domaine d'activité
 
-C'est un studio de jeu vidéo indépendant créé il y a 3 ans, composé de 5 personnes. Ils crée surtout des jeux de plateformes, pour tous les ages. Ils ont, pour l'instant, sorti cinq jeux.
+Ce studio est un start-up conçu il y a 6 mois, composé de 5 personnes. Ils travaillent sur un jeu depuis un an et ils nous ont demandé de construire leur site. Ils avaient déjà un site en construction mais à cause d'un manque de temps et de connaissances ils l'on abandonne et ils nous ont demandé de leur faire un autre.
 
 3. Description du besoin
 
-des nouveautés sortent assez souvent sur leurs jeux, notre client aimerait donc pouvoir mettre son site plus facilement à jour que pour l'instant. Il aimerait aussi avoir une plus belle vitrine pour son studio, être mieux référencé et avoir un jeu directement intégré au site pour retenir l'attention des visiteurs.
+Des nouveautés sortent assez souvent sur leurs jeux, notre client aimerait donc pouvoir mettre son site plus facilement à jour que pour l'instant. Il aimerait aussi avoir une plus belle vitrine pour son studio, être mieux référencé et avoir un jeu directement intégré au site pour retenir l'attention des visiteurs.
 
 4. Objectif / valeur ajoutée du projet pour le client
 
