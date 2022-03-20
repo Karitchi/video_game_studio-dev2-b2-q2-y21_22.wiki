@@ -67,8 +67,8 @@ Web-App
 
 1. Justification du choix 
 
-On a travaillé avec MongoDB dans le premier semestre et on a constaté que c'est un bon choix pour notre base de données grace a son scalabilité ses performances et sa flexibilité.
-Il utilise aussi un système de gestion en JSON et BSON qui est toujours un plus pour nous.
+On a travaillé avec MongoDB dans le premier semestre et on a constaté que c'est un bon choix pour notre base de données grace a sa scalabilité, ses performances et sa flexibilité.
+Elle utilise aussi un système de gestion en JSON et BSON qui est toujours un plus pour nous.
 
 2. Diagrammes
 
@@ -83,7 +83,7 @@ Il utilise aussi un système de gestion en JSON et BSON qui est toujours un plus
 1. Justification du choix du framework JS  
 
 Le framework utilisé serra React. 
-React est un framework relativement récent (2013) mais est déjà l'un des plus utilisé. Il vient de base avec une petite base de fonction intégréer mais on peut facilement ajouté des librairies en cas de besoin pour augmenté ces dernières. React se base sur le principe de composants, qui sont des petits modules que nous paramettrons comme nous le souhaittons (HTML, JS et CSS) et puis venons insérer dans notre page. Grâce à ce système, nous pouvons facilement réutilisé ces éléments, avons un code plus claire et ordonné et avons à notre dispossisions pleins d'éléments précréer par la communauté qui nous permets de gagné en temps et en éfficasiter.  
+React est un framework relativement récent (2013) mais est déjà l'un des plus utilisé. Il vient de base avec une petite base de fonction intégrée mais on peut facilement ajouté des librairies en cas de besoin pour augmenté ces dernières. React se base sur le principe de composants, qui sont des petits modules que nous paramétrons comme nous le souhaitons (HTML, JS et CSS) et puis venons insérer dans notre page. Grâce à ce système, nous pouvons facilement réutilisé ces éléments, avons un code plus claire et ordonné et avons à notre disposition pleins d'éléments créé par la communauté qui nous permet de gagné en temps et en efficacité.  
 
 ### Avantages
  
@@ -92,7 +92,7 @@ React est un framework relativement récent (2013) mais est déjà l'un des plus
 - bien documenté 
 - relativement facile à prendre en main
 - rapide
-- permet de charger les data sans rafraichir la page
+- permet de charger les data sans rafraîchir la page
 
 ### Désavantage
 
@@ -101,13 +101,13 @@ React est un framework relativement récent (2013) mais est déjà l'un des plus
 
 ### Concurent écarté
 
-**Angular** est très étoite concurence avec React est un excellent framework avec beaucoup de fonctionnalités. Il à été écarté car nous l'avons jugé comme trop complexe à prendre en main, se qui retarderait le dévloppement.  
+**Angular** est en étroite concurrence avec React est un excellent framework avec beaucoup de fonctionnalités. Il à été écarté car nous l'avons jugé comme trop complexe à prendre en main, se qui retarderait le développement.  
 
-**Vue.js** est l'étoile montante du framwork. Il est connue pour être facile d'utilisation et performant. Il à été écarté car il est le framwork ayant le moins de fonctionalités parmis ceux sité au-dessus.
+**Vue.js** est l'étoile montante du framwork. Il est connue pour être facile d'utilisation et performant. Il à été écarté car il est le framework ayant le moins de fonctionnalités parmi ceux cité au-dessus.
 
 2. Justification du choix pour la mise en oeuvre du CSS  
 
-Bootstrap-React: une bibliothèque permetant de profité des avantages bootstrap (permet de faire du responsive) tous en faisant du react.
+Bootstrap-React: une bibliothèque permettant de profité des avantages bootstrap (permet de faire du responsive) tous en faisant du react.
 
 3. Organisation du code
 
