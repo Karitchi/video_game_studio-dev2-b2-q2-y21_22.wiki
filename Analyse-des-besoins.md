@@ -36,7 +36,7 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 | Date         | Eléments discutés                   | Feedback du client |
 |--------------|-----------------------              |--------------------|
 |01/03/22      |Présentation des besoins principaux. |N/A                 |
-|20/03/22      |Discussion des modifications gestion admin. |D'accord                    |
+|20/03/22      |Présentation d'état d'avancement |D'accord                    |
 
 
 
