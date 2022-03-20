@@ -36,7 +36,7 @@ Symfony est un framework open-source basé sur PHP qui utilise le modèle de con
 
 ```
 Web-App
-├── modules
+├── models
 │   └── ...
 ├── src
 │   ├── Controller
