@@ -81,9 +81,9 @@ Grace a leur scalabilité, performances et flexibilité, on avait choisis de tra
 - Pas de système direct pour créer des liens entre les documents.
 
 2. Diagrammes
-![image](https://user-images.githubusercontent.com/86003342/159177320-4d8bf478-5356-4078-8d15-2e3329636d8b.png)
+![Untitled Workspace (2)](https://user-images.githubusercontent.com/60783220/159186075-06830b4e-fb04-4a17-9589-d3ebd2121c48.png)
 
-Les données sont classées par objets, contenant a chaque fois un id pour les identifier et différents champs pour le contenu.
+Les données sont classées par objets, contenant a chaque fois un id pour les identifier et différents champs pour le contenu. 
 
 # Frontend 
 
@@ -142,7 +142,10 @@ Web-App
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+Lien vers maquettes - https://www.figma.com/file/ZojA8tDn9e7yk8raLzMboz/Untitled?node-id=34%3A187
+
+![Untitled](https://user-images.githubusercontent.com/60783220/159186508-802df79b-cb9f-45cf-a82d-e6700e6f4068.png)
+
 
 5.  Fonctionnement
 
