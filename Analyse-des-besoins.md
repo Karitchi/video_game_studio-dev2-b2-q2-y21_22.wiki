@@ -52,8 +52,6 @@ Nous essayons d'avoir un appel avec le client toutes les deux semaines pour lui 
 
 # User Stories
 
-[Pour les US persos : Indiquer le nom de l'étudiant responsable]
-
 As a user, I would like a games page containing a list of all the games with a short description in order to obtain all the essential information of the different studio games at a glance.
 
 As a user, I would like a see game button that takes me to a page with a more detailed description of the selected game and a gallery of images to give me a better idea of the game.
