@@ -89,11 +89,12 @@ As a user, I would like a careers page containing recruitment information so tha
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+L'ux et l'ui de ce site sont assez classique puisqu'il s'agit d'un site vitrine, nous avons opté pour une barre de navigation en haut de la page, un affichage en grille pour le contenu de celle-ci, et un bas de page reprenant certaines informations légales, etc... 
+Nous avons fait attention a garder un contraste élevé et un certain espacement entre les éléments pour les différentes sections du site pour permettre une lecture facile et une navigation efficace.
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
+Notre client veux une site sobre pour que les images de leurs jeux vidéos ressortent mieux, et que celles-ci soient grandes. Nous lui avons donc proposer un design très simple, une grille pour les éléments principaux du site et une navbar et un footer blanc sur fond noir.
 
 Nous avons realiser une maquette a l'aide de figma : https://www.figma.com/file/ZojA8tDn9e7yk8raLzMboz/Untitled?node-id=2%3A58
 
