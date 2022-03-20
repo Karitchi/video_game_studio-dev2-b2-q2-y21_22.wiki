@@ -69,7 +69,7 @@ Web-App
 
 Dans notre projet, le client veut pouvoir modifier des donnes facilement. Le client doit aussi créer des nouvelles pages ou annonces facilement. Notre app doit pouvoir accommoder une large quantité des données.
 
-Grace a leur scalabilité, performances et flexibilité, on avait choisis de travailler avec une basse des donnes non-relationelle.
+Grace a leur scalabilité, performances et flexibilité, on avait choisis de travailler avec une basse de donnée non-relationnelle.
 
 ### Avantages
 
