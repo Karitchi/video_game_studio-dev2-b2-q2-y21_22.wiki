@@ -137,9 +137,6 @@ Web-App
 │   └── app.js
 │
 ├── templates
-│   ├── default
-│   │   └── index.html.twig
-│   └── base.html.twig
 │
 └── ...
 ```
