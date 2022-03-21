@@ -64,7 +64,7 @@ Pour ce projet on a choisi de faire un API interne pour avoir une separation ent
 |   Documentation   |
 |   https://symfony.com/doc/current/index.html   |
 |   https://symfony.com/projects/apiplatform   |
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+
 
 
 
