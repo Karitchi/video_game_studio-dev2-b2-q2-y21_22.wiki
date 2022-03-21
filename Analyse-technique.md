@@ -69,8 +69,6 @@ Pour ce projet on a choisi de faire un API interne pour avoir une separation ent
 
 
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
-
 # Base de données : Mongodb
 
 1. Justification du choix 
