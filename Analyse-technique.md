@@ -41,8 +41,6 @@ Web-App
 │   └── Controller
 │
 ├── templates
-│   ├── default
-│   └── base.html.twig
 │
 └── ...
 ```
