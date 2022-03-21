@@ -58,12 +58,16 @@ Web-App
 
 # API
 
-Pour ce projet on a choisi de faire un API interne pour avoir une separation entre l'interface et le backend. Cela permet de la flexibilité. Entre requests aucun client va pouvoir interagir avec le serveur. 
+Pour ce projet on a choisi de faire un API interne pour avoir une separation entre l'interface et le backend. Cela permet de la flexibilité. Entre requests aucun client va pouvoir interagir avec le serveur. L'API sera crée en utilisant Symfony et on va travailler dessus en utilisant PHP.
+
 
 |   Documentation   |
 |   https://symfony.com/doc/current/index.html   |
 |   https://symfony.com/projects/apiplatform   |
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+
+
+
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
