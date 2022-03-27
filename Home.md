@@ -29,6 +29,7 @@ Le client a besoin d'un site vitrine pour son entreprise de jeu vidéo indépend
 
 # Organisation du groupe
 
+On organise des réunions deux fois par semaine, début et fin de semaine, en dependant de la disponibilité des membres du groupe. Dans la première réunion, on organise et divise le travail. Dans la deuxième réunion, on regarde l'avancement et on explique ce qu'on avait fait.
 
 Nous communiquons grâce a un serveur discord. Cela nous permet de rapidement pouvoir se poser des questions sans perdre de temps.
 
