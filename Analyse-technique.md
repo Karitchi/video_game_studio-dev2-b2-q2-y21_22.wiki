@@ -2,8 +2,9 @@
 
 *Schéma représentant l'architecture de l'application Web*
 ![Schéma architecture](
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/71372147/160301194-c657bf57-9aef-4bcd-a69f-0849c5641271.png)
-)
+![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/71372147/160301296-fac2427a-3696-4d1d-9813-07bb3d8ecdfa.png)
+
+
 
 - L'utilisateur utilise le site Web
 - Le site demande à l'API les données que l'utilisateur souhaite
