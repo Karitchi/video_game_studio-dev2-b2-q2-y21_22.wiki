@@ -41,6 +41,13 @@ La plupart des sites sont conçus avec PHP. Symfony est un Framework open source
 Web-App
 ├── .idea
 ├── assets
+   └── components
+   └── controllers
+   └── pages
+   └── styles
+   └── app.js
+   └── bootstrap.js
+   └── controller.json
 ├── bin
 ├── config
 ├── node_modules
