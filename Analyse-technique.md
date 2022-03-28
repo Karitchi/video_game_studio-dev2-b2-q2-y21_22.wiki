@@ -59,7 +59,7 @@ Web-App
 
 # API
 
-Pour ce projet on a choisi de faire un API interne pour avoir une separation entre l'interface et le backend. Cela permet de la flexibilité. Entre requests aucun client va pouvoir interagir avec le serveur. L'API sera crée en utilisant Symfony et on va travailler dessus en utilisant PHP.
+Pour ce projet on a choisi de faire un API interne qui respecte la convention REST pour avoir une separation entre l'interface et le backend. Cela permet de la flexibilité. Entre requests aucun client va pouvoir interagir avec le serveur. L'API sera crée en utilisant Symfony et on va travailler dessus en utilisant PHP.
 
 
 |   Documentation   |
