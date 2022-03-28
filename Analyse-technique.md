@@ -19,7 +19,7 @@ Nous avons choisit d'utiliser php/symfony et Mongodb.
 
 1. Justification du choix 
 
-Symfony est un framework open-source basé sur PHP qui utilise le modèle de conception de projet MVC. Il permet aux développeurs de créer des applications évolutives et d'expérimenter l'environnement RAD (Rapid Application Development). Le cadre permet de tester, de déboguer et de documenter facilement des applications robustes de niveau entreprise.
+La plupart des sites sont conçus avec PHP. Symfony est un Framework open source basé sur PHP qui simplifie et accélère le processus de création des projets, simples ou complexes. Le framework est utilisé dans un large nombre d'entreprises et est maintenu aux standards attendus avec des updates régulières.
 
 ### Avantages
 - Capacités de gain de temps
