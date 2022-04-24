@@ -1,7 +1,8 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
-
+Nous avons décider d'utiliser deux outils de liting: 
+- EsLint : un outil d'analyse de code statique pour identifier les modèles problématiques trouvés dans le code JavaScript.
+- Prettier : est un code formatter dont le travail est de rendre le code plus propre et le faire collé aux standards.
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
