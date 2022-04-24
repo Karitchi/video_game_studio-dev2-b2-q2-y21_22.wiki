@@ -1,8 +1,7 @@
 # Architecture 
 
 *Schéma représentant l'architecture de l'application Web*
-![Schéma architecture](
-![Untitled Diagram drawio (1)](https://user-images.githubusercontent.com/71372147/160301296-fac2427a-3696-4d1d-9813-07bb3d8ecdfa.png)
+![Schéma_api](https://user-images.githubusercontent.com/62069633/164996884-b3313774-e28d-43ab-9774-45cfcdf45271.png)
 
 
 
