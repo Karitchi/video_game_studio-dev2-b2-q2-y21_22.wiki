@@ -15,17 +15,24 @@ Nous avons décider d'utiliser deux outils de liting:
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+- La page admin ne fonctionne pas à 100%
 
 # Bilan des implémentations individuelles d'US
 
 ## Bilan Nathan Sancke
 
-[US 1]https://github.com/Karitchi/Projet-dev-III/issues/19
-[US 2](https://github.com/Karitchi/Projet-dev-III/issues/22)
-[US 3]
+### Career page
+[US 1](https://github.com/Karitchi/Projet-dev-III/issues/31)
+[US 2](https://github.com/Karitchi/Projet-dev-III/issues/19)
+[US 3](https://github.com/Karitchi/Projet-dev-III/issues/22)
+
 
 Je pense que la qualité global de mon code est plutôt bonne. Le seul gros soucis est que pour une raison inconnu le fetch ne fonctionne pas comme je le souhaite ducoup j'ai du utilisé jquery mais celà à posé beaucoup de problèmes. 
+
+### Jeu vidéo  
+[US 1](https://github.com/Karitchi/Projet-dev-III/issues/32)
+
+Je m'attendais à se que se soit une tâche difficile mais en parlant à un ami dévlopeur de jeu vidéo il m'a conseillé d'utiliser l'outils Contruct2. Bien qu'il me fallu un petit temps de découverte de l'outils il était éffectivement assez facile de créer le jeu vidéo.
 
 ## Bilan [nom étud. 2]
 
