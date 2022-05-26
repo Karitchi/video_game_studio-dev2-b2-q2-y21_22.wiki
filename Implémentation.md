@@ -21,7 +21,9 @@ Nous avons décider d'utiliser deux outils de liting:
 
 ## Bilan Nathan Sancke
 
-[Lien vers la description de l'US implémentée]
+[US 1]https://github.com/Karitchi/Projet-dev-III/issues/19
+[US 2](https://github.com/Karitchi/Projet-dev-III/issues/22)
+[US 3]
 
 Je pense que la qualité global de mon code est plutôt bonne. Le seul gros soucis est que pour une raison inconnu le fetch ne fonctionne pas comme je le souhaite ducoup j'ai du utilisé jquery mais celà à posé beaucoup de problèmes. 
 
